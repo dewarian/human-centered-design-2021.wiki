@@ -85,7 +85,7 @@ The following topics I will put on the sideline:
 
 <sup><sub>Kinda ironic don't you think?</sub></sup>
 
-[Transcription of the interview with Darice De Costa, N. Bommezijn, 2021](https://www.notion.so/Notes-Darice-8b1c0b8760294660b707ead54e903817)
-[Cumulative collection of components to test with Darice De Costa, 2021](https://nathanneelis.github.io/human-centered-design-2021/font-emotion/font-emotion.html)
-[Course Assignment, HvA CMD Minor Web Development, K. Reynders, V. van Gemert, 2021](https://github.com/cmda-minor-web/human-centered-design-2021/blob/master/course/Opdracht.md)
+[Transcription of the interview with Darice De Costa, N. Bommezijn, 2021](https://www.notion.so/Notes-Darice-8b1c0b8760294660b707ead54e903817)  
+[Cumulative collection of components to test with Darice De Costa, 2021](https://nathanneelis.github.io/human-centered-design-2021/font-emotion/font-emotion.html)  
+[Course Assignment, HvA CMD Minor Web Development, K. Reynders, V. van Gemert, 2021](https://github.com/cmda-minor-web/human-centered-design-2021/blob/master/course/Opdracht.md)  
 [Cumulative collection of notes, Team Darice, 2021](https://docs.google.com/document/d/1ZsZj-KA7TAlmOElhN-op57KyOdlNyTn1t_NAczW1kDg/view)
