@@ -1,10 +1,10 @@
 **Table of Content**
 
-- [Introductions 👋](#introductions---)
-- [Problem 🤔](#problem---)
-- [How did we test? 🧪](#how-did-we-test----)
-- [Conclusions 🧐](#conclusions---)
-- [Bibliography 📚](#bibliography---)
+- [Introductions 👋](https://github.com/dewarian/human-centered-design-2021/wiki/Week-One#introductions-)
+- [Problem 🤔](#problem-)
+- [How did we test? 🧪](https://github.com/dewarian/human-centered-design-2021/wiki/Week-One#how-did-we-test-)
+- [Conclusions 🧐](https://github.com/dewarian/human-centered-design-2021/wiki/Week-One#conclusions-)
+- [Bibliography 📚](https://github.com/dewarian/human-centered-design-2021/wiki/Week-One#bibliography-)
 
 # Introductions 👋
 
