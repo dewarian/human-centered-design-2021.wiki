@@ -8,7 +8,7 @@
 
 # Introductions 👋
 
-Starting with inclusive design, Inclusive design focusing on one person, Darice.
+Starting with inclusive design, Inclusive design focusing on one person, Darice.\
 Darice is a 39-year-old Aruban who has been living in The Netherlands since she was 19 years old.
 What makes her interesting you might ask? She always had her hearing impaired but not completely, in high school she started wearing hearing aids. Slowly but surely because of circumstances, she became completely deaf on a later age.
 
