@@ -2,7 +2,7 @@ Welcome to the human-centered-design-2021 wiki!
 
 The wiki is in an ever changing state were new content will be added on a weekly basis.
 Be tuned if you are curious about my adventure in the subject Human Centred Design.
-![Don Norman Discoverability](https://thumbs.gfycat.com/UntidyFluffyAfricanporcupine-mobile.gif)
+![Don Norman Discoverability](https://media.nngroup.com/media/videos/thumbnails/Principles_of_Human_Centered_Design_Thumbnail.jpg)
 
 Available pages:
 
