@@ -54,7 +54,8 @@ I'll mention some insights which I've found most particularly interesting.
   - Likes how the transcript is separated in text bubbles.
 - Differentiating emotion based on colour is an 'eh', currently, they are shown by mentioning a specific emotion in brackets or parentheses. What Darice might find cool is to append a spoken sentence with an emoji depicting the emotion present at that time.
 - Darice finds it important that if a website or book is mentioned that it's directly available and not somewhere in the depths of hell called the bibliography. This also makes the transcript :sparkles: interactive :sparkles:.
-- Enjoys the accessibility and ability to change the font size and leading, including and most importantly, 🌚 dark mode 🌚.
+- Enjoys the accessibility and ability to change the font size and leading, including and most importantly,
+  🌚 dark mode 🌚.
 
 More can be found in [my transcription of the conversation we have had with Darice](https://www.notion.so/Notes-Darice-8b1c0b8760294660b707ead54e903817).
 
