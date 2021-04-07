@@ -1,3 +1,11 @@
+**Table of Content**
+
+- [Introductions 👋](#introductions---)
+- [Problem 🤔](#problem---)
+- [How did we test? 🧪](#how-did-we-test----)
+- [Conclusions 🧐](#conclusions---)
+- [Bibliography 📚](#bibliography---)
+
 # Introductions 👋
 
 Starting with inclusive design, Inclusive design focusing on one person, Darice.
@@ -73,7 +81,7 @@ The following topics I will put on the sideline:
 - A product that curates to the need of people with a hearing impairment, a place where they can find videos, podcasts, and more with a transcript, without having to navigate through many pages to see if the desired media even has a transcript.
 - A product that sends reminders or texts that a podcast became available with a transcript.
 
-# Bibliography
+# Bibliography 📚
 
 <sup><sub>Kinda ironic don't you think?</sub></sup>
 
