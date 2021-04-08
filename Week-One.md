@@ -81,6 +81,19 @@ The following topics I will put on the sideline:
 - A product that curates to the need of people with a hearing impairment, a place where they can find videos, podcasts, and more with a transcript, without having to navigate through many pages to see if the desired media even has a transcript.
 - A product that sends reminders or texts that a podcast became available with a transcript.
 
+# What's next 🔮
+
+What am I planning to do for the next round of testing? Currently I would like to expand the idea of creating a transcript for a podcast (maybe about the sitcom Friends or a TEDtalk) in a chat like manner emphasizing on colour, similar to how Whatsapp handles a groupchat.
+
+To carry over certain elements from the previous test I would need to create the following for my idea:
+
+- Changeable font-sizing and leading.
+- `Max-width` of `65ch` on paragraphs and or `600px`.
+- Colours to differentiate speakers.
+- Dark mode on the concept.
+
+An idea that came to me while I was writing this article is incorporating my conclusions or assumptions in the concept itself, so Darice can read it and tell her opinion about it as she is not only the target but also a senior in the frontend-development scene.
+
 # Bibliography 📚
 
 <sup><sub>Kinda ironic don't you think?</sub></sup>
