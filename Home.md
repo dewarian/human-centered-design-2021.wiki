@@ -5,7 +5,7 @@ Be tuned if you are curious about my adventure in the subject Human Centred Desi
 ![Don Norman Discoverability](https://media.nngroup.com/media/videos/thumbnails/Principles_of_Human_Centered_Design_Thumbnail.jpg)
 
 Available pages:
-
+- [Conclusion](https://github.com/dewarian/human-centered-design-2021/wiki/Conclusion)
 - [Testing in week One](https://github.com/dewarian/human-centered-design-2021/wiki/Week-One)
 - [Testing in week Two](https://github.com/dewarian/human-centered-design-2021/wiki/Week-Two)
 - [Testing in week Three](https://github.com/dewarian/human-centered-design-2021/wiki/Week-Three)
