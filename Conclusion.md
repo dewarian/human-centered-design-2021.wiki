@@ -50,6 +50,8 @@ Thus the challenge is to improve the experience with podcasts for Darice.
 
 Plainly? By getting to know Darice, her preferences, her wishes, and her earlier experiences. But it doesn't end here, because with that information we can create some assumptions. Those assumptions ofcourse have to be tested.
 
+[How to test with someone like Darice](https://github.com/dewarian/human-centered-design-2021/wiki/Testing)
+
 **What were those assumptions?** A few assumptions the team and I had were that _emotions was difficult to interpret_, _Where the tone of voice was at_, _difficult to follow_. Why these? Because that is what I see when I read a transcript.
 <details><summary>Screenshot TedTalk Transcript</summary><img width="840" alt="image" src="https://user-images.githubusercontent.com/13199349/116480869-752c8980-a882-11eb-9f57-f01f4b4e851a.png">
 </details>
