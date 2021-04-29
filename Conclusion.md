@@ -107,19 +107,24 @@ With this I could create a proof of concept that is exclusively for Darice.
 
 # Darice and exclusive design
 
+[Exclusive transcript page for Darice](https://www.dewarian.github.io/human-centered-desig-2021)
+
 **Study the situation with Darice**
 The situation with Darice is that she has become deaf, she cannot hear a podcast like others can. But that does not mean she is similar to other people who are deaf. Darice has clear memories of sound, music, speaking etc. But on the internet she might miss human error the most, because of the internet is being prioritised on content, I altered and tailored the content to have linguistic errors.
 
-![](https://user-images.githubusercontent.com/13199349/114869614-7a57f600-9df7-11eb-9603-68c65bc15494.png)
+![](https://user-images.githubusercontent.com/13199349/116502427-c0ab5b80-a8b3-11eb-9143-bae6403daf5a.png)
 
 **Ignore conventions for Darice**
 The web says 'use conventions', coincidentally as Darice is a front-end developer that advocates accessibility and inclusiveness she **really** likes the conventions for accessibility, thus it felt kind of counter-intuative. But as mentioned creating a human experience is all about breaking conventions. Human text is part of this. 
 
+![](https://user-images.githubusercontent.com/13199349/116501439-0f0b2b00-a8b1-11eb-978e-aaa0baa827d1.png)
 
 **Prioritise Darice's identity**
 As exclusive design is about focussing on a single personn over content, it is important to know what Darice likes. Besides her favourite show FRIENDS, she likes to read tedtalks, less is more design, science-fiction, food, and the human mind.
 
 To incorporate Darice's identity I opted to pick something we have in common, 'less is more'. Therefore the proof of concept incorporates a design principle we both like and use a podcast about her favourite show.
+
+![](https://user-images.githubusercontent.com/13199349/116502482-e20c4780-a8b3-11eb-842f-19cbba043c60.png)
 
 **Add nonsense for Darice**
 Things I've thought that were nonsensual to test were proven to be the most successful in Darice her eyes. I thought testing an idea where she could subscribe would give negativity gave me the biggest response as of yet. This showed me that ideas a run-of-the-mill designer deem unworthy become the most valuable aspects of testing. It might not work elsewhere
@@ -133,6 +138,7 @@ Things I've thought that were nonsensual to test were proven to be the most succ
 * [Profile Picture Darice de Cuba, Twitter 2021](https://twitter.com/darice)
 * [Human-centered-design-2021 Github, CMDA-Minor-Web, 2021](https://github.com/cmda-minor-web/human-centered-design-2021)
 * [Exclusive Design, Vasilis van Gemert, 2021](https://exclusive-design.vasilis.nl/)
+* [Script for Friends episode 101, guineapig, 2021](https://fangj.github.io/friends/season/0101.html)
 
 <details>
 <summary>Subject requirements</summary>
